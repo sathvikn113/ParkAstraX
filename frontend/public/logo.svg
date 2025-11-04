@@ -1,0 +1,40 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle with Gradient -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284c7;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0284c7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0369a1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main Circle Background -->
+  <circle cx="60" cy="60" r="58" fill="url(#grad1)"/>
+  
+  <!-- Car Icon -->
+  <g transform="translate(35, 45)">
+    <!-- Car Body -->
+    <path d="M 5 15 L 10 5 L 40 5 L 45 15 L 45 30 L 5 30 Z" fill="white" opacity="0.95"/>
+    
+    <!-- Car Windows -->
+    <rect x="12" y="8" width="12" height="8" fill="url(#grad2)" rx="1"/>
+    <rect x="26" y="8" width="12" height="8" fill="url(#grad2)" rx="1"/>
+    
+    <!-- Car Wheels -->
+    <circle cx="15" cy="30" r="4" fill="#334155" stroke="white" stroke-width="2"/>
+    <circle cx="35" cy="30" r="4" fill="#334155" stroke="white" stroke-width="2"/>
+    
+    <!-- Headlight -->
+    <circle cx="44" cy="20" r="1.5" fill="#fbbf24"/>
+  </g>
+  
+  <!-- Parking "P" Letter -->
+  <text x="60" y="75" font-family="Space Grotesk, sans-serif" font-size="32" font-weight="700" fill="white" text-anchor="middle">P</text>
+  
+  <!-- Location Pin Accent -->
+  <circle cx="85" cy="35" r="8" fill="#fbbf24" opacity="0.9"/>
+  <circle cx="85" cy="35" r="4" fill="#0A1929"/>
+</svg>
