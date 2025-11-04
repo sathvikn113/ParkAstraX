@@ -9,6 +9,15 @@ const Home = () => {
       {/* Hero Section */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
         <div className="text-center space-y-8">
+          {/* Logo */}
+          <div className="flex justify-center mb-8">
+            <img 
+              src="/logo.svg" 
+              alt="ParkAstraX Logo" 
+              className="w-32 h-32 animate-fade-in hover:scale-110 transition-transform duration-500"
+            />
+          </div>
+          
           <div className="space-y-4">
             <h1 className="text-5xl sm:text-7xl font-bold text-white tracking-tight">
               Smart Parking,
