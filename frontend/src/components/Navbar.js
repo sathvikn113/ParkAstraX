@@ -17,10 +17,12 @@ const Navbar = () => {
     <nav className="bg-[#0A1929] border-b border-cyan-500/20 sticky top-0 z-50 backdrop-blur-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <Link to="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-br from-cyan-400 to-blue-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">P</span>
-            </div>
+          <Link to="/" className="flex items-center space-x-3">
+            <img 
+              src="/logo-icon.svg" 
+              alt="ParkAstraX Logo" 
+              className="w-12 h-12 hover:scale-110 transition-transform duration-300"
+            />
             <span className="text-xl font-bold text-white">ParkAstraX</span>
           </Link>
 
